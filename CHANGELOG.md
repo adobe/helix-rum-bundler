@@ -1,3 +1,10 @@
+## [2.9.4](https://github.com/adobe/helix-rum-bundler/compare/v2.9.3...v2.9.4) (2026-12-03)
+
+
+### Bug Fixes
+
+* upgrade node runtime 22 > 24 ([c2519c8](https://github.com/adobe/helix-rum-bundler/commit/c2519c8c17cc32d2c6dacd32da5648d64a0eb690))
+
 ## [2.9.3](https://github.com/adobe/helix-rum-bundler/compare/v2.9.2...v2.9.3) (2026-12-01)
 
 
