@@ -23,7 +23,6 @@ jobs:
       ref:          ${{ inputs.ref }}
       account-id:   ${{ inputs.account_id }}
       lambda-role:  ${{ inputs.lambda_role || 'helix-service-role-rum-bundler' }}
-      node-version: '22.x'
       lint: false
       env-secrets: TEST_DOMAINKEY_AUTH
     secrets: inherit
