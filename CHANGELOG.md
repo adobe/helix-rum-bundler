@@ -1,3 +1,10 @@
+## [2.9.6](https://github.com/adobe/helix-rum-bundler/compare/v2.9.5...v2.9.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes to v3.1186.0 ([#557](https://github.com/adobe/helix-rum-bundler/issues/557)) ([f31ea80](https://github.com/adobe/helix-rum-bundler/commit/f31ea800aa86ea4a239aa017d279908f00dac96e))
+
 ## [2.9.5](https://github.com/adobe/helix-rum-bundler/compare/v2.9.4...v2.9.5) (2026-12-08)
 
 
