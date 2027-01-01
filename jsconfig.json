@@ -3,8 +3,9 @@
     "allowJs": true,
     "target": "ES2022",
     "module": "ESNext",
-    "moduleResolution": "node",
-    "checkJs": true
+    "moduleResolution": "bundler",
+    "checkJs": true,
+    "strict": false
   },
   "include": [
     "src"
