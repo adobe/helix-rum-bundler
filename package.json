@@ -91,7 +91,7 @@
     "nock": "13.5.6",
     "nodemon": "3.1.14",
     "semantic-release": "26.0.2",
-    "typescript": "5.9.3"
+    "typescript": "7.0.2"
   },
   "lint-staged": {
     "*.js": "eslint"
